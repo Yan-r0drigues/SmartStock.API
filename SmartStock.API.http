@@ -1,0 +1,6 @@
+@SmartStock.API_HostAddress = http://localhost:5162
+
+GET {{SmartStock.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
